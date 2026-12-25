@@ -1,0 +1,34 @@
+# Vivado and XSim working directories
+.Xil/
+xsim.dir/
+vivado_proj/
+sim/work/
+sim/cov/
+sim/merged/
+sim/logs/
+sim/report/
+*.jou
+*.pb
+*.wdb
+*.vcd
+*.wcfg.bak
+*.log
+*.str
+*.dcp
+*.backup.*
+webtalk*
+dfx_runtime.txt
+
+# Preserve the archived, sanitized test logs
+!results/logs/*.log
+
+# Local configuration, archives and editor files
+.env
+*.rar
+*.zip
+*.7z
+*.tmp
+*.swp
+__pycache__/
+.DS_Store
+Thumbs.db
