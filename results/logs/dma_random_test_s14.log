@@ -1,0 +1,11 @@
+# xsim v2025.2 (64-bit)
+# xsim {tb_snap} -testplusarg UVM_TESTNAME=dma_random_test -testplusarg ITER=40 -cov_db_dir ../cov -cov_db_name dma_random_test_s14 -autoloadwcfg -runall -sv_seed 14
+UVM_INFO @ 0: reporter [RNTST] Running test dma_random_test...
+UVM_INFO @ 1139275000: uvm_test_top.env.vsqr@@s [RANDOM] 40 random iterations completed
+UVM_INFO @ 1141275000: uvm_test_top.env.cov [COV] cfg=87.2% axi=81.0% arb=97.9% irq=81.2% err=0.0% sensor=100.0% apb=66.7%
+UVM_INFO @ 1141275000: uvm_test_top.env.scb [SCB] checks=31001  rd_bursts=1671 wr_bursts=4302 wr_beats=18160  apb=14730  arbitrations=4302 (wins 939/1350/1083/930)
+UVM_INFO @ 1141275000: uvm_test_top [RESULT] *** TEST PASSED: dma_random_test ***
+UVM_INFO :    9
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0

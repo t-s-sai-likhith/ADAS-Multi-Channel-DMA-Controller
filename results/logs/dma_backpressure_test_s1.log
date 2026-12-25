@@ -1,0 +1,10 @@
+# xsim v2025.2 (64-bit)
+# xsim {tb_snap} -testplusarg UVM_TESTNAME=dma_backpressure_test -testplusarg ITER=25 -cov_db_dir ../cov -cov_db_name dma_backpressure_test_s1 -autoloadwcfg -runall -sv_seed 1
+UVM_INFO @ 0: reporter [RNTST] Running test dma_backpressure_test...
+UVM_INFO @ 75865000: uvm_test_top.env.cov [COV] cfg=40.8% axi=29.3% arb=51.8% irq=58.3% err=0.0% sensor=83.3% apb=66.7%
+UVM_INFO @ 75865000: uvm_test_top.env.scb [SCB] checks=2686  rd_bursts=0 wr_bursts=96 wr_beats=1536  apb=2131  arbitrations=96 (wins 32/32/32/0)
+UVM_INFO @ 75865000: uvm_test_top [RESULT] *** TEST PASSED: dma_backpressure_test ***
+UVM_INFO :    9
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0

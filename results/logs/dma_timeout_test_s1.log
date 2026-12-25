@@ -1,0 +1,10 @@
+# xsim v2025.2 (64-bit)
+# xsim {tb_snap} -testplusarg UVM_TESTNAME=dma_timeout_test -testplusarg ITER=25 -cov_db_dir ../cov -cov_db_name dma_timeout_test_s1 -autoloadwcfg -runall -sv_seed 1
+UVM_INFO @ 0: reporter [RNTST] Running test dma_timeout_test...
+UVM_INFO @ 12765000: uvm_test_top.env.cov [COV] cfg=49.5% axi=43.8% arb=47.4% irq=66.7% err=46.7% sensor=0.0% apb=66.7%
+UVM_INFO @ 12765000: uvm_test_top.env.scb [SCB] checks=152  rd_bursts=8 wr_bursts=8 wr_beats=128  apb=63  arbitrations=12 (wins 3/3/3/3)
+UVM_INFO @ 12765000: uvm_test_top [RESULT] *** TEST PASSED: dma_timeout_test ***
+UVM_INFO :    8
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0

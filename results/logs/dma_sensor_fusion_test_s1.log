@@ -1,0 +1,15 @@
+# xsim v2025.2 (64-bit)
+# xsim {tb_snap} -testplusarg UVM_TESTNAME=dma_sensor_fusion_test -testplusarg ITER=25 -cov_db_dir ../cov -cov_db_name dma_sensor_fusion_test_s1 -autoloadwcfg -runall -sv_seed 1
+UVM_INFO @ 0: reporter [RNTST] Running test dma_sensor_fusion_test...
+UVM_INFO @ 174535000: uvm_test_top.env.vsqr@@s [FUSION] CH0      camera 4608 words done after 17259 cycles
+UVM_INFO @ 174685000: uvm_test_top.env.vsqr@@s [FUSION] CH1       radar  256 words done after 1556 cycles
+UVM_INFO @ 174775000: uvm_test_top.env.vsqr@@s [FUSION] CH2       lidar 1024 words done after 5288 cycles
+UVM_INFO @ 174865000: uvm_test_top.env.vsqr@@s [FUSION] CH3 diagnostics  512 words done after 17345 cycles
+UVM_INFO @ 174955000: uvm_test_top.env.vsqr@@s [FUSION] bus utilisation 16833 busy cycles of 17399 (96%), 6400 beats
+UVM_INFO @ 176955000: uvm_test_top.env.cov [COV] cfg=64.3% axi=63.1% arb=84.6% irq=58.3% err=0.0% sensor=83.3% apb=70.8%
+UVM_INFO @ 176955000: uvm_test_top.env.scb [SCB] checks=6948  rd_bursts=32 wr_bursts=512 wr_beats=6400  apb=40  arbitrations=512 (wins 288/64/128/32)
+UVM_INFO @ 176955000: uvm_test_top [RESULT] *** TEST PASSED: dma_sensor_fusion_test ***
+UVM_INFO :   13
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0

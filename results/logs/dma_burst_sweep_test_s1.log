@@ -1,0 +1,10 @@
+# xsim v2025.2 (64-bit)
+# xsim {tb_snap} -testplusarg UVM_TESTNAME=dma_burst_sweep_test -testplusarg ITER=25 -cov_db_dir ../cov -cov_db_name dma_burst_sweep_test_s1 -autoloadwcfg -runall -sv_seed 1
+UVM_INFO @ 0: reporter [RNTST] Running test dma_burst_sweep_test...
+UVM_INFO @ 109515000: uvm_test_top.env.cov [COV] cfg=64.0% axi=81.0% arb=47.4% irq=50.0% err=0.0% sensor=0.0% apb=66.7%
+UVM_INFO @ 109515000: uvm_test_top.env.scb [SCB] checks=2946  rd_bursts=463 wr_bursts=463 wr_beats=1972  apb=385  arbitrations=463 (wins 125/138/116/84)
+UVM_INFO @ 109515000: uvm_test_top [RESULT] *** TEST PASSED: dma_burst_sweep_test ***
+UVM_INFO :    8
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
